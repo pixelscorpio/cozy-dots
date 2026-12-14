@@ -76,3 +76,6 @@ Optional (depending on your setup):
 - Change base/target cursor names in the same script:
   - `NOCTALIA_CURSOR_BASE_THEME` (default `Dusky-B`)
   - `NOCTALIA_CURSOR_THEME_NAME` (default `Noctalia-Dusky`)
+
+
+![My Arch Rice](img.png)
